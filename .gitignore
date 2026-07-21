@@ -1,0 +1,69 @@
+# === OS / Editor ===
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-*
+
+# === Logs ===
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# === Dependencies ===
+node_modules/
+vendor/
+.venv/
+env/
+venv/
+
+# === Build / Dist ===
+dist/
+build/
+out/
+*.tgz
+*.tar.gz
+
+# === Environment / Secrets ===
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# === Java / JVM ===
+*.class
+target/
+*.jar
+*.war
+*.ear
+
+# === Compiled files ===
+*.exe
+*.dll
+*.so
+*.dylib
+
+# === Coverage / Test ===
+coverage/
+.nyc_output/
+*.lcov
+
+# === Misc ===
+tmp/
+temp/
+.cache/
